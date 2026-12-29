@@ -1,2 +1,0 @@
-# betta
-Regalo Betta 
